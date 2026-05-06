@@ -1,4 +1,4 @@
-# Makima (Reze) - Advanced Human-Like Discord AI 🤖
+# Makima (Reze) - Advanced Human-Like Discord AI
 
 Hey! This is a personal project I built because I was tired of generic Discord bots that feel like basic ChatGPT wrappers, forget who you are after two messages, and always sound like a helpful assistant.
 
