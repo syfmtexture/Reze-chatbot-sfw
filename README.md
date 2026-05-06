@@ -4,7 +4,7 @@ Hey! This is a personal project I built because I was tired of generic Discord b
 
 I wanted to build a bot that actually feels like a *real member* of the server. Something with long-term memory, distinct personality traits, dynamic moods, grudges, and the ability to hold a natural conversation.
 
-## 🧠 Core Architecture & Features
+##  Core Architecture & Features
 
 This isn't just a simple script that forwards messages to an API. It's a complex state machine built to simulate human behavior.
 
